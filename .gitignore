@@ -1,0 +1,9 @@
+# trained weights are never committed (they live in Docker Hub + the Kaggle checkpoint dataset)
+model/
+*.pt
+kaggle_out/
+train.txt
+test.txt
+__pycache__/
+.kaggle/
+kaggle.json

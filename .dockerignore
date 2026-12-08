@@ -1,0 +1,10 @@
+.git
+data
+kaggle
+jenkins
+scripts
+docs
+config
+*.txt
+!app/requirements.txt
+__pycache__
